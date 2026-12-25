@@ -1,1 +1,346 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Ninth Chapter | 2026–2027</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #08090d;
+  color: white;
+  font-family: Georgia, serif;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+  background:
+    radial-gradient(ellipse at center,
+    #34343a 0%, #14151a 35%, #08090d 75%);
+}
+
+.top {
+  font-family: Arial, sans-serif;
+  color: #aaa;
+  letter-spacing: 6px;
+  font-size: 11px;
+}
+
+h1 {
+  font-size: clamp(48px, 12vw, 85px);
+  font-weight: normal;
+  letter-spacing: 5px;
+  line-height: 1.1;
+  margin: 35px 0;
+  text-shadow: 0 0 25px #aaa;
+}
+
+h1 span {
+  color: #aaa;
+}
+
+.subtitle {
+  color: #bcbcc2;
+  font-size: 17px;
+  font-style: italic;
+}
+
+.year {
+  margin-top: 18px;
+  color: #777;
+  font: 12px Arial;
+  letter-spacing: 4px;
+}
+
+.btn {
+  margin-top: 40px;
+  padding: 15px 30px;
+  background: transparent;
+  border: 1px solid #aaa;
+  color: white;
+  letter-spacing: 3px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: .4s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+
+.section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.label {
+  color: #888;
+  font: 11px Arial;
+  letter-spacing: 5px;
+}
+
+h2 {
+  font-size: 30px;
+  font-weight: normal;
+  margin: 20px 0;
+}
+
+.description {
+  color: #999;
+  font: 14px Arial;
+  line-height: 1.8;
+}
+
+.upload {
+  display: inline-block;
+  margin: 35px 0 20px;
+  padding: 15px 25px;
+  border: 1px solid #888;
+  color: white;
+  font: 12px Arial;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+input {
+  display: none;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  opacity: .8;
+}
+
+.category {
+  margin: 35px 0;
+  padding: 30px 15px;
+  border: 1px solid #292a30;
+  background: linear-gradient(135deg,#17181e,#090a0e);
+}
+
+.category h3 {
+  font-weight: normal;
+  letter-spacing: 3px;
+  font-size: 19px;
+}
+
+.category p {
+  margin-top: 12px;
+  color: #888;
+  font: 12px Arial;
+}
+
+.viewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #050505f5;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.viewer img {
+  max-width: 95%;
+  max-height: 75vh;
+  object-fit: contain;
+}
+
+.viewer button {
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: transparent;
+  color: white;
+  border: 1px solid #888;
+}
+
+footer {
+  padding: 55px 15px;
+  text-align: center;
+  color: #777;
+  font: 11px Arial;
+  letter-spacing: 4px;
+  line-height: 2.2;
+}
+
+@media(min-width:700px) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+  <p class="top">THE CLASS OF 2026 – 2027</p>
+
+  <h1>
+    THE NINTH<br>
+    <span>CHAPTER</span>
+  </h1>
+
+  <p class="subtitle">
+    One class. Countless memories.
+  </p>
+
+  <p class="year">2026 – 2027</p>
+
+  <button class="btn" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">
+    RELIVE THE MEMORIES
+  </button>
+
+</section>
+
+<section class="section" id="memories">
+
+  <p class="label">OUR STORY · OUR PEOPLE</p>
+
+  <h2>Every picture has a story.</h2>
+
+  <p class="description">
+    The laughs, the chaos, the friendships.<br>
+    A chapter we will never forget.
+  </p>
+
+  <div class="category">
+    <h3>OUR CLASSROOM</h3>
+    <p>Where every memory began.</p>
+  </div>
+
+  <div class="category">
+    <h3>OUR FRIENDS</h3>
+    <p>People who made the year special.</p>
+  </div>
+
+  <div class="category">
+    <h3>THE FUN MOMENTS</h3>
+    <p>Memories that still make us laugh.</p>
+  </div>
+
+  <div class="category">
+    <h3>SCHOOL EVENTS</h3>
+    <p>Moments worth remembering.</p>
+  </div>
+
+  <div class="category">
+    <h3>THE LAST CHAPTER</h3>
+    <p>One year. Memories forever.</p>
+  </div>
+
+  <label class="upload" for="photos">
+    + ADD YOUR PHOTOS
+  </label>
+
+  <input type="file" id="photos" accept="image/*" multiple>
+
+  <div class="gallery" id="gallery"></div>
+
+  <button class="btn" onclick="startSlideshow()">
+    PLAY OUR MEMORIES
+  </button>
+
+</section>
+
+<div class="viewer" id="viewer">
+  <img id="slide" alt="Class memory">
+  <button onclick="stopSlideshow()">CLOSE ×</button>
+</div>
+
+<footer>
+  THE NINTH CHAPTER<br>
+  2026 – 2027<br>
+  ONE CLASS. ONE STORY. FOREVER.
+</footer>
+
+<script>
+let photos = [];
+let current = 0;
+let timer = null;
+
+document.getElementById("photos").addEventListener("change", function() {
+
+  Array.from(this.files).forEach(file => {
+
+    if (!file.type.startsWith("image/")) return;
+
+    const url = URL.createObjectURL(file);
+    photos.push(url);
+
+    const img = document.createElement("img");
+    img.src = url;
+    img.alt = "Our class memory";
+
+    img.onclick = () => openPhoto(photos.indexOf(url));
+
+    document.getElementById("gallery").appendChild(img);
+
+  });
+
+  this.value = "";
+});
+
+function openPhoto(index) {
+  current = index;
+  document.getElementById("viewer").style.display = "flex";
+  document.getElementById("slide").src = photos[current];
+}
+
+function startSlideshow() {
+
+  if (photos.length === 0) {
+    alert("Upload some memories first!");
+    return;
+  }
+
+  clearInterval(timer);
+  openPhoto(0);
+
+  timer = setInterval(() => {
+    current = (current + 1) % photos.length;
+    document.getElementById("slide").src = photos[current];
+  }, 3000);
+}
+
+function stopSlideshow() {
+  clearInterval(timer);
+  timer = null;
+  document.getElementById("viewer").style.display = "none";
+}
+</script>
+
+</body>
+</html>
+
